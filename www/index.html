@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover"
+  />
+
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#2196f3" />
+
+  <title>LStory</title>
+
+  <!-- Framework7 -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/framework7@8/framework7-bundle.min.css"
+  />
+
+  <!-- CSS do app -->
+  <link rel="stylesheet" href="css/index.css" />
+  <link rel="stylesheet" href="css/detalhes.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+
+  <!-- Material Design Icons (CDN – CORRIGIDO) -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css"
+  />
+
+  <!-- Fonte -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Remix Icons -->
+  <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+ />
+
+</head>
+
+
+<body>
+  <!-- App root element -->
+  <div id="app">
+    <!-- Your main view -->
+    <div class="view view-main">
+      <!-- TAB BAR -->
+      <div id="menuPrincipal" class="toolbar toolbar-bottom">
+        <div class="toolbar-inner display-flex">
+          <a href="/index/" class="tab-link link active">
+            <i class="ri-home-5-line"></i>
+            <span>Home</span>
+          </a>
+          <a href="/search/" class="tab-link link">
+            <i class="ri-search-2-line"></i>
+            <span>Busca</span>
+          </a>
+          <a href="/favorites/" class="tab-link link">
+            <i class="ri-heart-3-line"></i>
+            <span>Favoritos</span>
+          </a>
+          <a href="/profile/" class="tab-link link">
+            <i class="ri-user-line"></i>
+            <span>Usuário</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Initial Page -->
+      <div data-name="index" class="page color-theme-blue">
+        <!-- NAV TOPO -->
+        <div class="top-nav">
+          <h1 class="title-logo"><span>L</span>Story</h1>
+          <a href="/carrinho/" class="btn-cart" data-count="0">
+            <i class="ri-shopping-bag-line"></i>
+          </a>
+        </div>
+
+        <form>
+          <input id="search" placeholder="O que você procura?" type="text" />
+          <i class="icone-busca ri-search-2-line"></i>
+        </form>
+
+        <!-- Scrollable content -->
+        <div class="page-content">
+          <div class="block no-margin-top">
+            <!-- Swiper -->
+            <div class="swiper mySwiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <img class="img-fluid" src="img/propaganda.png" />
+                </div>
+                <div class="swiper-slide">
+                  <img class="img-fluid" src="img/propaganda2.png" />
+                </div>
+                <div class="swiper-slide">
+                  <img class="img-fluid" src="img/propaganda3.png" />
+                </div>
+                <div class="swiper-slide">
+                  <img class="img-fluid" src="img/propaganda4.png" />
+                </div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+
+            <div class="display-flex align-itens-center justify-content-space-between">
+              <h2>Categorias</h2>
+              <a href="#">Veja todas <i class="mdi mdi-arrow-right"></i></a>
+            </div>
+
+            <!-- Categorias -->
+            <div class="swiper categorias">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide"><button class="filter-btn active">Todas</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Celulares</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Laptops</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Eletrônicos</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Roupas</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Calçados</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Acessórios</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Beleza</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Casa e Jardim</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Móveis</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Brinquedos</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Esportes</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Livros</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Música</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Jogos</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Computadores</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Eletrodomésticos</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Ferramentas</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Jóias</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Automóveis</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Relógios</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Produtos para Pets</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Saúde</button></div>
+                <div class="swiper-slide"><button class="filter-btn">Produtos Naturais</button></div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+
+            <!-- Produtos -->
+            <div
+              id="produtos"
+              class="margin-top row display-flex align-items-center justify-content-start"
+            >
+              <!-- Exemplo de Skeleton -->
+              <div class="item-card">
+                <a href="/detalhes/" class="item">
+                  <div class="img-container skeleton-effect-wave"></div>
+                  <div class="nome-rating">
+                    <span
+                      style="margin-left: auto; width: 90px"
+                      class="gelo skeleton-effect-wave skeleton-block color-gray"
+                    ></span>
+                    <span
+                      style="width: 20px; margin-right: 5px"
+                      class="gelo skeleton-effect-wave skeleton-block"
+                    ></span>
+                    <span
+                      style="width: 30px; margin-right: 15px"
+                      class="gelo skeleton-effect-wave skeleton-block"
+                    ></span>
+                  </div>
+                  <div class="price">
+                    <span
+                      style="margin-top: 5px; height: 20px; width: 60px"
+                      class="gelo skeleton-effect-wave skeleton-block"
+                    ></span>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <br /><br /><br /><br /><br /><br /><br /><br />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ✅ Framework7 JS via CDN (corrigido) -->
+  <script src="https://cdn.jsdelivr.net/npm/framework7@8/framework7-bundle.min.js"></script>
+
+  <!-- jQuery -->
+  <script src="lib/jquery-3.7.0.min.js"></script>
+
+  <!-- Cordova (deve vir antes do seu script principal) -->
+  <!-- <script src="cordova.js"></script> -->
+
+  <!-- App principal -->
+  <script src="js/app.js"></script>
+
+<!-- Página de detalhes (OBRIGATÓRIO) -->
+  <script src="js/detalhes.js"></script>
+
+  <!-- Roteamento do app -->
+  <script src="js/routes.js"></script>
+</body>
+
+</html>
